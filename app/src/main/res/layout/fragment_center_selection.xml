@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Chọn trung tâm"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/on_surface" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bước 3/5"
+                android:textSize="14sp"
+                android:textColor="@color/on_surface_variant"
+                android:background="@drawable/step_badge_background"
+                android:padding="8dp" />
+
+        </LinearLayout>
+
+        <!-- Service Info -->
+        <TextView
+            android:id="@+id/tv_service_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dịch vụ: Bảo dưỡng định kỳ - 500,000 VNĐ"
+            android:textSize="16sp"
+            android:textColor="@color/on_surface_variant"
+            android:background="@drawable/info_background"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Vehicle Info -->
+        <TextView
+            android:id="@+id/tv_vehicle_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Xe: Tesla Model 3 (2023) - 51G-123.45"
+            android:textSize="16sp"
+            android:textColor="@color/on_surface_variant"
+            android:background="@drawable/info_background"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Selected Center Display -->
+        <TextView
+            android:id="@+id/tv_selected_center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Đã chọn: EV Service Center HCM - 123 Nguyễn Huệ, Q1, TP.HCM"
+            android:textSize="16sp"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:background="@drawable/selected_service_background"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone" />
+
+        <!-- Centers List -->
+        <LinearLayout
+            android:id="@+id/layout_centers_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Next Button -->
+        <Button
+            android:id="@+id/btn_next"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="TIẾP THEO"
+            android:background="@drawable/button_primary_disabled"
+            android:textColor="@color/on_primary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:drawableEnd="@drawable/ic_arrow_right"
+            android:drawablePadding="12dp"
+            android:gravity="center"
+            android:enabled="false" />
+
+    </LinearLayout>
+
+</ScrollView>

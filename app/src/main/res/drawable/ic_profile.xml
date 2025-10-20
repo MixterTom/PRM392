@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <!-- Background Circle with gradient effect -->
+  <path
+      android:fillColor="#E8F5E8"
+      android:pathData="M12,12m-11,0a11,11 0,1 1,22 0a11,11 0,1 1,-22 0"/>
+  <!-- Inner circle -->
+  <path
+      android:fillColor="#F0F8FF"
+      android:pathData="M12,12m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0"/>
+  <!-- Person Icon with better design -->
+  <path
+      android:fillColor="#4CAF50"
+      android:pathData="M12,12c2.5,0 4.5,-2 4.5,-4.5S14.5,3 12,3s-4.5,2 -4.5,4.5S9.5,12 12,12zM12,14c-3,0 -9,1.5 -9,4.5v1.5h18v-1.5c0,-3 -6,-4.5 -9,-4.5z"/>
+  <!-- Decorative elements as circles -->
+  <path
+      android:fillColor="#81C784"
+      android:pathData="M8,8m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"/>
+  <path
+      android:fillColor="#81C784"
+      android:pathData="M16,8m-1,0a1,1 0,1 1,2 0a1,1 0,1 1,-2 0"/>
+</vector>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="Trang chủ" />
+    
+    <item
+        android:id="@+id/nav_vehicle"
+        android:icon="@drawable/ic_vehicle"
+        android:title="Xe của tôi" />
+    
+    <item
+        android:id="@+id/nav_booking"
+        android:icon="@drawable/ic_booking_highlight"
+        android:title="Đặt lịch"
+        android:enabled="true"
+        android:visible="true" />
+    
+    <item
+        android:id="@+id/nav_services"
+        android:icon="@drawable/ic_services"
+        android:title="Dịch vụ" />
+    
+    <item
+        android:id="@+id/nav_messages"
+        android:icon="@drawable/ic_messages"
+        android:title="Tin nhắn" />
+    
+</menu>

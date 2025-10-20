@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">EV Service Center</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Đăng nhập</string>
+    <string name="login_subtitle">Chào mừng bạn quay trở lại</string>
+    <string name="email_or_phone_hint">Email hoặc số điện thoại</string>
+    <string name="password_hint">Mật khẩu</string>
+    <string name="remember_me">Ghi nhớ đăng nhập</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="google_login">Đăng nhập với Google</string>
+    <string name="no_account">Chưa có tài khoản?</string>
+    <string name="register_link">Đăng ký ngay</string>
+    
+    <!-- Register Screen -->
+    <string name="register_title">Đăng ký</string>
+    <string name="register_subtitle">Tạo tài khoản mới</string>
+    <string name="full_name_hint">Họ và tên</string>
+    <string name="email_hint">Email</string>
+    <string name="confirm_password_hint">Xác nhận mật khẩu</string>
+    <string name="phone_hint">Số điện thoại</string>
+    <string name="date_of_birth_hint">Ngày sinh</string>
+    <string name="gender_hint">Giới tính</string>
+    <string name="address_hint">Địa chỉ</string>
+    <string name="register_button">Đăng ký</string>
+    <string name="have_account">Đã có tài khoản?</string>
+    <string name="login_link">Đăng nhập ngay</string>
+    
+    <!-- Validation Messages -->
+    <string name="validation_required">Trường này là bắt buộc</string>
+    <string name="validation_email_invalid">Email không đúng định dạng</string>
+    <string name="validation_password_weak">Mật khẩu phải có ít nhất 6 ký tự</string>
+    <string name="validation_password_strong">Mật khẩu phải có ít nhất 8 ký tự, bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt</string>
+    <string name="validation_phone_invalid">Số điện thoại phải bắt đầu bằng 0 và có đúng 10 số</string>
+    <string name="validation_password_mismatch">Xác nhận mật khẩu không khớp</string>
+    <string name="validation_name_length">Họ tên phải từ 2-100 ký tự</string>
+    
+    <!-- Success Messages -->
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="register_success">Đăng ký thành công!</string>
+    <string name="logout_success">Đăng xuất thành công!</string>
+    
+    <!-- Error Messages -->
+    <string name="login_failed">Đăng nhập thất bại</string>
+    <string name="register_failed">Đăng ký thất bại</string>
+    <string name="network_error">Lỗi kết nối mạng</string>
+    <string name="server_error">Lỗi máy chủ</string>
+    <string name="unknown_error">Có lỗi xảy ra</string>
+    
+    <!-- Loading Messages -->
+    <string name="logging_in">Đang đăng nhập...</string>
+    <string name="registering">Đang đăng ký...</string>
+    <string name="loading">Đang tải...</string>
+    
+    <!-- Gender Options -->
+    <string name="gender_male">Nam</string>
+    <string name="gender_female">Nữ</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Hủy</string>
+    <string name="retry">Thử lại</string>
+    <string name="close">Đóng</string>
+    <string name="save">Lưu</string>
+    <string name="edit">Chỉnh sửa</string>
+    <string name="delete">Xóa</string>
+    <string name="confirm">Xác nhận</string>
+</resources>
